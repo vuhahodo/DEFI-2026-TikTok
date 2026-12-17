@@ -1,0 +1,5 @@
+ablation_experiment,removed_group,R2_M4_Full,R2_ablation,observed_delta_R2,bootstrap_mean_delta_R2,ci_95_low,ci_95_high,p_value_two_sided,significant_at_0.05,n_bootstrap
+M4-G4,Group 4,0.6008,0.5075,-0.0933,-0.0933,-0.0966,-0.09,0.0,True,5000
+M4-G3,Group 3,0.6008,0.6014,0.0006,0.0006,-0.0008,0.0021,0.3996,False,5000
+M4-G2,Group 2,0.6008,0.5851,-0.0157,-0.0157,-0.0173,-0.0141,0.0,True,5000
+M4-G1,Group 1,0.6008,0.6007,-0.0001,-0.0001,-0.0017,0.0015,0.8836,False,5000

@@ -1,0 +1,4 @@
+experiment,model,R2,MAE,Spearman
+M4_baseline_row_level,LightGBM,0.6008,2.6419,0.7583
+M4_temporal,LightGBM,0.4515,3.1816,0.6763
+M4_temporal,RandomForest,0.38,3.4072,0.6197

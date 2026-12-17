@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+**/data/
+**/*_outputs/
+*.parquet
+*.joblib
+*.log
+.env*
+.DS_Store

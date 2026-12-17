@@ -1,0 +1,5 @@
+ablation_experiment,removed_group,n_features_removed,feature_count_share_of_M4_Full,raw_delta_R2_LightGBM,delta_R2_normalized_by_feature_share
+M4-G4,Group 4,66,0.4552,-0.0933,-0.2049
+M4-G3,Group 3,53,0.3655,0.0006,0.0017
+M4-G2,Group 2,14,0.0966,-0.0157,-0.1623
+M4-G1,Group 1,12,0.0828,-0.0001,-0.0013

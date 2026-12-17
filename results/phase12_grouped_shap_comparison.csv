@@ -1,0 +1,9 @@
+experiment,feature_group,n_features_in_group,pct_of_total_shap
+M4_continuous_Group4,Group 1,12,5.15
+M4_continuous_Group4,Group 2,14,20.61
+M4_continuous_Group4,Group 3,53,15.16
+M4_continuous_Group4,Group 4,66,59.08
+M4_discretized_Group4,Group 1,12,5.48
+M4_discretized_Group4,Group 2,14,23.17
+M4_discretized_Group4,Group 3,53,18.55
+M4_discretized_Group4,Group 4,66,52.8

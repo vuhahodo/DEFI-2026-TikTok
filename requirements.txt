@@ -1,0 +1,8 @@
+pandas>=1.5
+numpy>=1.23
+scikit-learn>=1.1
+pyarrow>=10
+lightgbm>=4
+shap>=0.44
+scipy>=1.9
+statsmodels>=0.13

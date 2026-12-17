@@ -1,0 +1,21 @@
+fold,feature_group,n_features_in_group,pct_of_total_shap
+0,Group 1,12,5.2427
+0,Group 2,14,20.0314
+0,Group 3,53,15.8033
+0,Group 4,66,58.9226
+1,Group 1,12,4.1537
+1,Group 2,14,21.8796
+1,Group 3,53,14.2461
+1,Group 4,66,59.7206
+2,Group 1,12,4.0867
+2,Group 2,14,21.5906
+2,Group 3,53,15.3568
+2,Group 4,66,58.9659
+3,Group 1,12,4.2832
+3,Group 2,14,22.1372
+3,Group 3,53,12.5552
+3,Group 4,66,61.0244
+4,Group 1,12,4.7167
+4,Group 2,14,20.311
+4,Group 3,53,14.1356
+4,Group 4,66,60.8367

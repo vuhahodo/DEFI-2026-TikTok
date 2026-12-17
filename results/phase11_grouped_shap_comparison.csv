@@ -1,0 +1,9 @@
+experiment,feature_group,n_features_in_group,pct_of_total_shap
+M4_baseline_row_level,Group 1,,5.15
+M4_baseline_row_level,Group 2,,20.61
+M4_baseline_row_level,Group 3,,15.16
+M4_baseline_row_level,Group 4,,59.08
+M4_temporal,Group 1,12,4.45
+M4_temporal,Group 2,14,19.91
+M4_temporal,Group 3,53,15.26
+M4_temporal,Group 4,66,60.38

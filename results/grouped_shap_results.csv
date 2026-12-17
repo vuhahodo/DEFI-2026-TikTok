@@ -1,0 +1,17 @@
+experiment,feature_group,n_features_in_group,sum_mean_abs_shap,pct_of_total_shap,net_mean_shap_direction
+M1_VideoContentOnly,Group 1,12,1.0641648534841315,100.0,-0.007433628174054399
+M1_VideoContentOnly,Group 2,0,0.0,0.0,0.0
+M1_VideoContentOnly,Group 3,0,0.0,0.0,0.0
+M1_VideoContentOnly,Group 4,0,0.0,0.0,0.0
+M2_PlusCreatorInfluence,Group 1,12,0.7625016681106824,19.09,-0.005687131686086411
+M2_PlusCreatorInfluence,Group 2,14,3.231792488318471,80.91,-0.07388250032829802
+M2_PlusCreatorInfluence,Group 3,0,0.0,0.0,0.0
+M2_PlusCreatorInfluence,Group 4,0,0.0,0.0,0.0
+M3_PlusTextEmotional,Group 1,12,0.5500485450388986,9.78,0.007732410863259161
+M3_PlusTextEmotional,Group 2,14,2.5173820857578035,44.77,-0.04578923221298691
+M3_PlusTextEmotional,Group 3,53,2.5554654722016448,45.45,-0.034035545711005685
+M3_PlusTextEmotional,Group 4,0,0.0,0.0,0.0
+M4_FullMultimodal,Group 1,12,0.42979303583234907,5.15,0.016369171072867762
+M4_FullMultimodal,Group 2,14,1.7216702614732446,20.61,-0.017998514133284196
+M4_FullMultimodal,Group 3,53,1.2663294742055002,15.16,-0.017746581505402988
+M4_FullMultimodal,Group 4,66,4.935050825137783,59.08,-0.053234030696426286

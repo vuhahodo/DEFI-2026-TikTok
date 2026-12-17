@@ -1,0 +1,5 @@
+feature_group,mean_pct_of_total_shap,std_pct_of_total_shap,min_pct_of_total_shap,max_pct_of_total_shap,mean_rank,rank_per_seed,rank_stable_across_all_seeds
+Group 4,59.0616,0.2812,58.7898,59.4556,1.0,"42:1,123:1,456:1,789:1,999:1",True
+Group 2,20.7853,0.2437,20.5841,21.0943,2.0,"42:2,123:2,456:2,789:2,999:2",True
+Group 3,15.1183,0.0861,14.9664,15.1769,3.0,"42:3,123:3,456:3,789:3,999:3",True
+Group 1,5.0348,0.0785,4.946,5.1455,4.0,"42:4,123:4,456:4,789:4,999:4",True

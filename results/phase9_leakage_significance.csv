@@ -1,0 +1,4 @@
+config,split_strategy,R2_original,R2_corrected,observed_delta_R2,bootstrap_mean_delta_R2,ci_95_low,ci_95_high,p_value_two_sided,significant_at_0.05,n_bootstrap
+M3,row-level,0.5075,0.5034,-0.0041,-0.0041,-0.0055,-0.0027,0.0,True,5000
+M4,row-level,0.6008,0.601,0.0002,0.0003,-0.0007,0.0012,0.5876,False,5000
+M4-CG,creator-disjoint (GroupKFold),0.1748,0.173,-0.0018,-0.0018,-0.0038,0.0002,0.0736,False,5000

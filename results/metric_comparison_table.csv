@@ -1,0 +1,11 @@
+experiment,model,n_features,n_train,n_val,R2,MAE,Spearman,runtime_sec
+M1_VideoContentOnly,LightGBM,12,183956,45990,0.0295,4.2564,0.1325,34.3
+M1_VideoContentOnly,RandomForest,12,183956,45990,0.0281,4.2581,0.1277,34.3
+M2_PlusCreatorInfluence,LightGBM,26,183956,45990,0.4317,3.2438,0.6361,152.6
+M2_PlusCreatorInfluence,RandomForest,26,183956,45990,0.4378,3.184,0.632,152.6
+M3_PlusTextEmotional,LightGBM,79,183956,45990,0.5075,3.0006,0.6896,512.7
+M3_PlusTextEmotional,RandomForest,79,183956,45990,0.4375,3.192,0.6221,512.7
+M4_FullMultimodal,LightGBM,145,183956,45990,0.6008,2.6419,0.7583,849.4
+M4_FullMultimodal,RandomForest,145,183956,45990,0.5501,2.835,0.7199,849.4
+M4_sensitivity_WITH_leakage_flagged,LightGBM,147,183956,45990,0.6077,2.61,0.7622,799.9
+M4_sensitivity_WITH_leakage_flagged,RandomForest,147,183956,45990,0.5704,2.7552,0.7337,799.9
